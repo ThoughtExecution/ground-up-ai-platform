@@ -63,7 +63,7 @@ at any time, and every number in this README was measured on the running platfor
 - [Repository layout](#repository-layout)
 - [Build history](#build-history)
 - [Status and scope](#status-and-scope)
-- [Work with me](#work-with-me)
+- [Work with us](#work-with-us)
 - [License](#license)
 
 ---
