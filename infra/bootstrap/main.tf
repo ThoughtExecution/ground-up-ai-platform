@@ -27,7 +27,7 @@ provider "aws" {
 
   default_tags {
     tags = {
-      Project   = "ai-llm-agents-deployment-platform"
+      Project   = "ground-up-ai-platform"
       Component = "ci-bootstrap"
       ManagedBy = "terraform"
     }
@@ -41,7 +41,7 @@ variable "region" {
 }
 
 variable "github_repository" {
-  description = "GitHub repository allowed to assume the roles, as owner/name (e.g. rishirajbansal/ai-llm-agents-deployment-platform)."
+  description = "GitHub repository allowed to assume the roles, as owner/name (e.g. ThoughtExecution/ground-up-ai-platform)."
   type        = string
 
   validation {
