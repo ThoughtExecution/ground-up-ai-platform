@@ -50,7 +50,7 @@ also with the circuit breaker and the alarms.
 
 ## One-time setup
 
-1. **AWS (per account):** `make ci-bootstrap GITHUB_REPO=<owner>/ai-llm-agents-deployment-platform`
+1. **AWS (per account):** `make ci-bootstrap GITHUB_REPO=<owner>/ground-up-ai-platform`
    creates the state bucket, the GitHub OIDC provider and the plan/deploy roles (`infra/bootstrap`), writes
    `infra/envs/<env>/backend.hcl` and prints the repository variables. Prod in its own account: run it there too
    with `CI_ENVS=prod`, and set `DEV_ACCOUNT_ID` plus a pull permission on the dev repositories (see

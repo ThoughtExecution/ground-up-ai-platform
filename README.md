@@ -573,14 +573,14 @@ workloads; known gaps are listed as residual risks in the [security document](do
 
 ## Work with me
 
-I design and build platforms like this one: private LLM gateways, RAG, AI agents with safe tool use, evals and
+We design and build platforms like this one: private LLM gateways, RAG, AI agents with safe tool use, evals and
 release gates, cost engineering and production operations on AWS.
 
 - **AI platform review:** architecture, security, cost and quality assessment of an existing setup
 - **Production readiness:** evals, SLOs, alarms, runbooks and an eval-gated release process
 - **Build:** this platform, adapted to your models, data, tools and compliance needs
 
-Reach me on [LinkedIn](https://www.linkedin.com/in/thoughtexecution-services-&-technologies-pvt-ltd-) or at sales@thoughtexecution.com.
+Reach us on [LinkedIn](https://www.linkedin.com/company/thoughtexecution-services-&-technologies-pvt-ltd-/) or at sales@thoughtexecution.com.
 
 ## License
 
