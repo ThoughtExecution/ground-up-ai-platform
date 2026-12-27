@@ -571,7 +571,7 @@ records:
 This is a reference implementation. Review every control against your own requirements before running regulated
 workloads; known gaps are listed as residual risks in the [security document](docs/security.md).
 
-## Work with me
+## Work with us
 
 We design and build platforms like this one: private LLM gateways, RAG, AI agents with safe tool use, evals and
 release gates, cost engineering and production operations on AWS.
