@@ -35,7 +35,7 @@ provider "aws" {
 
   default_tags {
     tags = {
-      Project     = "ai-llm-agents-deployment-platform"
+      Project     = "ground-up-ai-platform"
       Environment = var.environment
       ManagedBy   = "terraform"
     }

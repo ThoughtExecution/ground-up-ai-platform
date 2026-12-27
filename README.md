@@ -2,9 +2,9 @@
 
 ### Secure, cost-controlled infrastructure for LLMs and AI agents on AWS, from architecture to production
 
-[![CI](https://github.com/rishirajbansal/ai-llm-agents-deployment-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/rishirajbansal/ai-llm-agents-deployment-platform/actions/workflows/ci.yml)
-[![Infra plan](https://github.com/rishirajbansal/ai-llm-agents-deployment-platform/actions/workflows/infra.yml/badge.svg)](https://github.com/rishirajbansal/ai-llm-agents-deployment-platform/actions/workflows/infra.yml)
-[![Docs](https://github.com/rishirajbansal/ai-llm-agents-deployment-platform/actions/workflows/docs.yml/badge.svg)](https://rishirajbansal.github.io/ai-llm-agents-deployment-platform/)
+[![CI](https://github.com/ThoughtExecution/ground-up-ai-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/ThoughtExecution/ground-up-ai-platform/actions/workflows/ci.yml)
+[![Infra plan](https://github.com/ThoughtExecution/ground-up-ai-platform/actions/workflows/infra.yml/badge.svg)](https://github.com/ThoughtExecution/ground-up-ai-platform/actions/workflows/infra.yml)
+[![Docs](https://github.com/ThoughtExecution/ground-up-ai-platform/actions/workflows/docs.yml/badge.svg)](https://ThoughtExecution.github.io/ground-up-ai-platform/)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 **A production-grade, reusable platform for running LLMs and AI agents on AWS: private by default, governed per
@@ -33,8 +33,8 @@ at any time, and every number in this README was measured on the running platfor
 
 | | |
 |---|---|
-| **Documentation site** | [rishirajbansal.github.io/ai-llm-agents-deployment-platform](https://rishirajbansal.github.io/ai-llm-agents-deployment-platform/) |
-| **Interactive architecture** | [Architecture explorer](https://rishirajbansal.github.io/ai-llm-agents-deployment-platform/architecture-explorer.html): click any of 24 components for its code and decision record, or watch five request flows animate |
+| **Documentation site** | [ThoughtExecution.github.io/ground-up-ai-platform](https://ThoughtExecution.github.io/ground-up-ai-platform/) |
+| **Interactive architecture** | [Architecture explorer](https://ThoughtExecution.github.io/ground-up-ai-platform/architecture-explorer.html): click any of 24 components for its code and decision record, or watch five request flows animate |
 | **Cloud** | AWS: Bedrock, ECS Fargate + EC2 GPU, Lambda, RDS Postgres + pgvector, ElastiCache Redis, DynamoDB, S3, API Gateway, Cognito, WAF, KMS, CloudTrail, GuardDuty, X-Ray |
 | **AI stack** | LiteLLM gateway, LangGraph agent, MCP tools (Bedrock AgentCore Gateway), Bedrock Guardrails, vLLM, Titan embeddings |
 | **Delivery** | Terraform (one platform module, dev + prod), GitHub Actions with OIDC, ECS blue/green, k6, OpenTelemetry |
@@ -142,7 +142,7 @@ cost and risk numbers before they approve a launch.
 ## Architecture
 
 > [!TIP]
-> **See it move:** the [interactive architecture explorer](https://rishirajbansal.github.io/ai-llm-agents-deployment-platform/architecture-explorer.html)
+> **See it move:** the [interactive architecture explorer](https://ThoughtExecution.github.io/ground-up-ai-platform/architecture-explorer.html)
 > animates an agent turn with human approval, a streaming chat, a tenant model call, document ingestion and a
 > release, step by step. Click any component for what it does, the code behind it and the decision that explains it.
 
@@ -479,7 +479,7 @@ Thresholds, severities and response times: [SLOs](docs/slos.md) and the [runbook
 | Document | For | What it covers |
 |---|---|---|
 | [Architecture](docs/architecture.md) | Architects, engineers | Context, components, network, request flows, data stores, environments, failure handling |
-| [Architecture explorer](https://rishirajbansal.github.io/ai-llm-agents-deployment-platform/architecture-explorer.html) | Everyone | Clickable, animated version of the architecture with code and decisions |
+| [Architecture explorer](https://ThoughtExecution.github.io/ground-up-ai-platform/architecture-explorer.html) | Everyone | Clickable, animated version of the architecture with code and decisions |
 | [Security](docs/security.md) | Security, risk, compliance | Threat model, trust boundaries, OWASP LLM Top 10 mapping, controls, red-team evidence, residual risks |
 | [Cost report](docs/cost-report.md) | Budget owners, leadership | Unit economics, benchmark, monthly cost by volume, break-even, cost levers |
 | [Evals](docs/evals.md) | ML engineers, product | Eval method, dataset, red team, release gate, how to add a case |
@@ -489,7 +489,7 @@ Thresholds, severities and response times: [SLOs](docs/slos.md) and the [runbook
 | [Runbooks](docs/runbooks/README.md) | On-call | Incident flow, alarm-to-runbook map, 12 runbooks for real failures |
 | [Deliverables guide](docs/deliverables.md) | Consultants, clients | How each document becomes a client deliverable; engagement packages |
 
-Browse them all on the [documentation site](https://rishirajbansal.github.io/ai-llm-agents-deployment-platform/),
+Browse them all on the [documentation site](https://ThoughtExecution.github.io/ground-up-ai-platform/),
 or locally with `make docs-serve`.
 
 ## Quick start
@@ -505,7 +505,7 @@ python3 -m venv .venv && source .venv/bin/activate
 make install && make test && make lint
 
 # 2. One-time per AWS account: Terraform state bucket + GitHub OIDC roles (docs/cicd.md)
-make ci-bootstrap GITHUB_REPO=<owner>/ai-llm-agents-deployment-platform
+make ci-bootstrap GITHUB_REPO=<owner>/ground-up-ai-platform
 
 # 3. Configure and deploy dev (about 40 minutes for every phase)
 cp infra/envs/dev/terraform.tfvars.example infra/envs/dev/terraform.tfvars   # region, model_id, options
@@ -580,7 +580,7 @@ release gates, cost engineering and production operations on AWS.
 - **Production readiness:** evals, SLOs, alarms, runbooks and an eval-gated release process
 - **Build:** this platform, adapted to your models, data, tools and compliance needs
 
-Reach me on [LinkedIn](https://www.linkedin.com/in/rishirajbansal) or at rishi@rishirajbansal.com.
+Reach me on [LinkedIn](https://www.linkedin.com/in/thoughtexecution-services-&-technologies-pvt-ltd-) or at sales@thoughtexecution.com.
 
 ## License
 
@@ -591,4 +591,4 @@ AI models are not part of this repository and keep their own terms: Gemma (Googl
 service terms) are accepted through Amazon Bedrock model access; Qwen3 (Apache-2.0) is downloaded from Hugging
 Face by the GPU tier. Third-party software and container images used at build or run time keep their own licenses.
 
-Copyright 2026 Rishi Raj Bansal.
+Copyright 2026 ThoughtExecution.
